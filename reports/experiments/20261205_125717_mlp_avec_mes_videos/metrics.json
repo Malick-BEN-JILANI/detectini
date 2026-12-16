@@ -1,0 +1,16 @@
+{
+  "run_id": "20261205_125717_mlp_avec_mes_videos",
+  "date": "2026-12-05 12:57",
+  "hidden": "256-128",
+  "dropout": 0.3,
+  "lr": 0.001,
+  "batch": 64,
+  "params": 541316,
+  "epochs": 12,
+  "best_epoch": 2,
+  "train_time_s": 11.3,
+  "val_loss": 0.3284,
+  "test_loss": 0.504,
+  "test_acc": 0.9337,
+  "test_f1_macro": 0.9161
+}

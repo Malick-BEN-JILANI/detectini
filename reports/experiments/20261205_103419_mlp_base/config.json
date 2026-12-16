@@ -1,0 +1,69 @@
+{
+  "name": "mlp_base",
+  "hidden": [
+    256,
+    128
+  ],
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch": 64,
+  "epochs": 60,
+  "patience": 10,
+  "seed": 42,
+  "run_id": "20261205_103419_mlp_base",
+  "n_params": 541316,
+  "classes": [
+    "marche",
+    "course",
+    "immobile",
+    "chute"
+  ],
+  "class_weights": [
+    0.666,
+    1.29,
+    0.672,
+    4.227
+  ],
+  "split_sequences": {
+    "test": {
+      "chute": 81,
+      "course": 141,
+      "immobile": 520,
+      "marche": 516
+    },
+    "train": {
+      "chute": 376,
+      "course": 1232,
+      "immobile": 2364,
+      "marche": 2386
+    },
+    "val": {
+      "chute": 87,
+      "course": 170,
+      "immobile": 527,
+      "marche": 389
+    }
+  },
+  "split_videos": {
+    "test": {
+      "chute": 4,
+      "course": 7,
+      "immobile": 15,
+      "marche": 15
+    },
+    "train": {
+      "chute": 20,
+      "course": 32,
+      "immobile": 70,
+      "marche": 70
+    },
+    "val": {
+      "chute": 4,
+      "course": 7,
+      "immobile": 15,
+      "marche": 15
+    }
+  },
+  "architecture": "MLP(\n  (net): Sequential(\n    (0): Linear(in_features=1980, out_features=256, bias=True)\n    (1): BatchNorm1d(256, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n    (2): ReLU()\n    (3): Dropout(p=0.3, inplace=False)\n    (4): Linear(in_features=256, out_features=128, bias=True)\n    (5): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n    (6): ReLU()\n    (7): Dropout(p=0.3, inplace=False)\n    (8): Linear(in_features=128, out_features=4, bias=True)\n  )\n)"
+}

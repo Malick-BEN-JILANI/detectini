@@ -1,0 +1,16 @@
+video,debut_s,fin_s,classe,ensemble
+IMG_9788.mov,0.0,1.0,incertain,train
+IMG_9788.mov,1.0,2.6,chute,train
+IMG_9788.mov,2.6,18.8,incertain,train
+IMG_9788.mov,18.8,20.4,chute,train
+IMG_9788.mov,20.4,36.76,incertain,train
+IMG_9788.mov,36.76,38.36,chute,train
+IMG_9788.mov,38.36,51.4,incertain,train
+IMG_9788.mov,51.4,53.0,chute,train
+IMG_9788.mov,53.0,62.8,incertain,train
+IMG_9788.mov,62.8,69.04,incertain,val
+IMG_9788.mov,69.04,70.64,chute,val
+IMG_9788.mov,70.64,76.26,incertain,val
+IMG_9788.mov,76.26,83.16,incertain,test
+IMG_9788.mov,83.16,84.76,chute,test
+IMG_9788.mov,84.76,89.72,incertain,test

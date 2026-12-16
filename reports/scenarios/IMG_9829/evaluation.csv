@@ -1,0 +1,3 @@
+critere,attendu,obtenu,score
+faux positifs (événements sans vérité terrain),0,"33 (11.5 / min) : course@1s, course@2s, course@2s, course@3s, sortie@9s, intrusion_debut@21s, stationnement@33s, stationnement@48s, course@55s, course@58s, course@61s, course@64s, course@66s, course@69s, course@69s, course@71s, course@72s, chute@97s, chute@98s, course@104s, entree@119s, course@120s, course@122s, sortie@124s, course@132s, intrusion_debut@134s, course@139s, intrusion_debut@148s, course@153s, course@155s, course@163s, course@172s, chute@172s",
+fausses alertes de chute — MLP,0,"11 (3.8 / min) : 55s, 61s, 63s, 68s, 73s, 93s, 97s, 112s, 122s, 150s, 154s",

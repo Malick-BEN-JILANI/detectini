@@ -1,0 +1,16 @@
+{
+  "run_id": "20261205_132945_mlp_plus_chutes",
+  "date": "2026-12-05 13:30",
+  "hidden": "256-128",
+  "dropout": 0.3,
+  "lr": 0.001,
+  "batch": 64,
+  "params": 541316,
+  "epochs": 11,
+  "best_epoch": 1,
+  "train_time_s": 15.0,
+  "val_loss": 0.3108,
+  "test_loss": 0.4886,
+  "test_acc": 0.9152,
+  "test_f1_macro": 0.9048
+}

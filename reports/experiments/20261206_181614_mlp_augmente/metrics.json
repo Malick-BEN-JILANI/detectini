@@ -1,0 +1,16 @@
+{
+  "run_id": "20261206_181614_mlp_augmente",
+  "date": "2026-12-06 18:16",
+  "hidden": "256-128",
+  "dropout": 0.3,
+  "lr": 0.001,
+  "batch": 64,
+  "params": 541316,
+  "epochs": 11,
+  "best_epoch": 1,
+  "train_time_s": 12.8,
+  "val_loss": 0.3305,
+  "test_loss": 0.2712,
+  "test_acc": 0.9194,
+  "test_f1_macro": 0.91
+}

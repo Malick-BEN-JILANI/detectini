@@ -1,0 +1,72 @@
+{
+  "name": "mlp_augmente",
+  "hidden": [
+    256,
+    128
+  ],
+  "dropout": 0.3,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch": 64,
+  "epochs": 60,
+  "patience": 10,
+  "seed": 42,
+  "augment": true,
+  "aug_copies": 2,
+  "run_id": "20261206_181614_mlp_augmente",
+  "n_params": 541316,
+  "n_augmented": 5484,
+  "classes": [
+    "marche",
+    "course",
+    "immobile",
+    "chute"
+  ],
+  "class_weights": [
+    0.866,
+    0.667,
+    1.161,
+    2.062
+  ],
+  "split_sequences": {
+    "test": {
+      "chute": 59,
+      "course": 272,
+      "immobile": 495,
+      "marche": 377
+    },
+    "train": {
+      "chute": 1588,
+      "course": 4910,
+      "immobile": 2820,
+      "marche": 3780
+    },
+    "val": {
+      "chute": 49,
+      "course": 599,
+      "immobile": 584,
+      "marche": 720
+    }
+  },
+  "split_videos": {
+    "test": {
+      "chute": 5,
+      "course": 9,
+      "immobile": 16,
+      "marche": 15
+    },
+    "train": {
+      "chute": 28,
+      "course": 52,
+      "immobile": 81,
+      "marche": 101
+    },
+    "val": {
+      "chute": 6,
+      "course": 9,
+      "immobile": 19,
+      "marche": 22
+    }
+  },
+  "architecture": "MLP(\n  (net): Sequential(\n    (0): Linear(in_features=1980, out_features=256, bias=True)\n    (1): BatchNorm1d(256, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n    (2): ReLU()\n    (3): Dropout(p=0.3, inplace=False)\n    (4): Linear(in_features=256, out_features=128, bias=True)\n    (5): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n    (6): ReLU()\n    (7): Dropout(p=0.3, inplace=False)\n    (8): Linear(in_features=128, out_features=4, bias=True)\n  )\n)"
+}

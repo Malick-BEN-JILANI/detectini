@@ -1,0 +1,10 @@
+etape,ms_par_image,part
+lecture,15.02,36%
+mediapipe,16.74,40%
+stabilisation,9.19,22%
+zone,0.03,0%
+mlp,0.49,1%
+affichage,0.25,1%
+cinematique,0.02,0%
+TOTAL (avec stabilisation),41.73,24.0 fps
+"TOTAL (caméra fixe, sans stabilisation)",32.54,30.7 fps

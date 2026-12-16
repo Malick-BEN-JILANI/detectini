@@ -1,0 +1,4 @@
+source,sequences,accuracy,f1_macro,classes
+kth,859,0.9278,0.8362,"course, immobile, marche"
+moi,304,0.8684,0.6718,"chute, course, immobile, marche"
+urfd,40,1.0,1.0,chute

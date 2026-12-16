@@ -1,0 +1,44 @@
+# ---------- Environnement / outils ----------
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+.vscode/
+.github/modernize/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- Secrets (ne jamais versionner) ----------
+.env
+.env.*
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# ---------- Données personnelles (voir README, section 11) ----------
+# Vidéos de personnes réelles (visages, silhouettes, lieux)
+*.mp4
+*.mov
+*.avi
+*.MOV
+data/raw/*
+# Squelettes extraits de personnes réelles (données biométriques)
+data/processed/*
+*.npy
+*.npz
+# Images contenant des images de la vidéo (visages / salle réelle)
+reports/etiquetage/
+reports/scenarios/*/carte_chaleur.png
+# Scénario nommé d'après une personne
+reports/scenarios/yosra_scenrio/
+# Supports de cours personnels
+reports/guide_*
+
+# ---------- Modèles téléchargeables ----------
+models/*
+
+!**/.gitkeep

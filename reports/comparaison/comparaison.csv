@@ -1,0 +1,66 @@
+video,methode,critere,valeur,unite
+IMG_9795,regles,état marche,0.737,part des images
+IMG_9795,regles,état course,0.2,part des images
+IMG_9795,regles,état immobile,1.0,part des images
+IMG_9795,regles,état chute,0.0,part des images
+IMG_9795,regles,état (toutes classes),0.462,part des images
+IMG_9795,regles,course détectée,1.0,1 = oui
+IMG_9795,regles,délai de détection course,1.6,s
+IMG_9795,regles,fausses alertes course,1.975,par minute
+IMG_9795,regles,chute détectée,0.0,1 = oui
+IMG_9795,regles,fausses alertes chute,2.304,par minute
+IMG_9795,mlp,état marche,0.632,part des images
+IMG_9795,mlp,état course,0.692,part des images
+IMG_9795,mlp,état immobile,0.872,part des images
+IMG_9795,mlp,état chute,0.826,part des images
+IMG_9795,mlp,état (toutes classes),0.78,part des images
+IMG_9795,mlp,course détectée,1.0,1 = oui
+IMG_9795,mlp,délai de détection course,0.2,s
+IMG_9795,mlp,fausses alertes course,8.229,par minute
+IMG_9795,mlp,chute détectée,1.0,1 = oui
+IMG_9795,mlp,délai de détection chute,1.4,s
+IMG_9795,mlp,fausses alertes chute,3.95,par minute
+IMG_9795,fusion,état marche,0.632,part des images
+IMG_9795,fusion,état course,0.707,part des images
+IMG_9795,fusion,état immobile,0.872,part des images
+IMG_9795,fusion,état chute,0.826,part des images
+IMG_9795,fusion,état (toutes classes),0.786,part des images
+IMG_9795,fusion,course détectée,1.0,1 = oui
+IMG_9795,fusion,délai de détection course,0.12,s
+IMG_9795,fusion,fausses alertes course,8.887,par minute
+IMG_9795,fusion,chute détectée,1.0,1 = oui
+IMG_9795,fusion,délai de détection chute,1.4,s
+IMG_9795,fusion,fausses alertes chute,0.987,par minute
+IMG_9801,regles,état marche,1.0,part des images
+IMG_9801,regles,état course,0.139,part des images
+IMG_9801,regles,état immobile,0.937,part des images
+IMG_9801,regles,état chute,0.146,part des images
+IMG_9801,regles,état (toutes classes),0.603,part des images
+IMG_9801,regles,course détectée,1.0,1 = oui
+IMG_9801,regles,délai de détection course,15.28,s
+IMG_9801,regles,fausses alertes course,0.0,par minute
+IMG_9801,regles,chute détectée,1.0,1 = oui
+IMG_9801,regles,délai de détection chute,0.0,s
+IMG_9801,regles,fausses alertes chute,0.0,par minute
+IMG_9801,mlp,état marche,1.0,part des images
+IMG_9801,mlp,état course,0.63,part des images
+IMG_9801,mlp,état immobile,1.0,part des images
+IMG_9801,mlp,état chute,0.779,part des images
+IMG_9801,mlp,état (toutes classes),0.862,part des images
+IMG_9801,mlp,course détectée,1.0,1 = oui
+IMG_9801,mlp,délai de détection course,1.0,s
+IMG_9801,mlp,fausses alertes course,0.699,par minute
+IMG_9801,mlp,chute détectée,1.0,1 = oui
+IMG_9801,mlp,délai de détection chute,0.8,s
+IMG_9801,mlp,fausses alertes chute,3.495,par minute
+IMG_9801,fusion,état marche,1.0,part des images
+IMG_9801,fusion,état course,0.657,part des images
+IMG_9801,fusion,état immobile,1.0,part des images
+IMG_9801,fusion,état chute,0.779,part des images
+IMG_9801,fusion,état (toutes classes),0.87,part des images
+IMG_9801,fusion,course détectée,1.0,1 = oui
+IMG_9801,fusion,délai de détection course,1.0,s
+IMG_9801,fusion,fausses alertes course,0.699,par minute
+IMG_9801,fusion,chute détectée,1.0,1 = oui
+IMG_9801,fusion,délai de détection chute,0.8,s
+IMG_9801,fusion,fausses alertes chute,0.0,par minute

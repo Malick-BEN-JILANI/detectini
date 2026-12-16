@@ -1,0 +1,6 @@
+[server]
+# vidéos de téléphone : jusqu'à 2 Go
+maxUploadSize = 2000
+
+[browser]
+gatherUsageStats = false

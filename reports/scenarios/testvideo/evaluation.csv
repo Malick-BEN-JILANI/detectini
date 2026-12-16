@@ -1,0 +1,3 @@
+critere,attendu,obtenu,score
+faux positifs (événements sans vérité terrain),0,"7 (6.2 / min) : sortie@2s, intrusion_debut@26s, intrusion_debut@35s, chute@46s, intrusion_debut@57s, entree@59s, sortie@63s",
+fausses alertes de chute — MLP,0,"2 (1.8 / min) : 46s, 53s",

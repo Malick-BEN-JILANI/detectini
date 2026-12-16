@@ -1,0 +1,38 @@
+horodatage,t_s,evenement,detail
+00:00.96,0.96,course,vitesse max 2.4 m/s
+00:17.56,17.56,intrusion_debut,zone_interdite
+00:25.64,25.64,intrusion_fin,durée 8.1 s
+00:44.48,44.48,stationnement,immobile 15 s
+00:51.40,51.4,course,vitesse max 3.2 m/s
+00:52.20,52.2,course,vitesse max 4.2 m/s
+00:53.16,53.16,chute,tronc 56°
+00:57.44,57.44,chute,tronc 46°
+00:58.76,58.76,course,vitesse max 3.3 m/s
+01:05.00,65.0,chute,tronc 45°
+01:11.56,71.56,sortie,total sorties 1
+01:12.04,72.04,entree,total entrées 1
+01:30.20,90.2,intrusion_debut,zone_interdite
+01:31.88,91.88,intrusion_fin,durée 1.7 s
+01:35.52,95.52,chute,tronc 45°
+01:36.64,96.64,sortie,total sorties 2
+01:37.36,97.36,entree,total entrées 2
+01:57.48,117.48,course,vitesse max 8.7 m/s
+02:00.00,120.0,entree,total entrées 3
+02:05.72,125.72,course,vitesse max 4.3 m/s
+02:06.76,126.76,entree,total entrées 4
+02:13.48,133.48,course,vitesse max 2.7 m/s
+02:15.36,135.36,intrusion_debut,zone_interdite
+02:16.16,136.16,intrusion_fin,durée 0.8 s
+02:20.76,140.76,sortie,total sorties 3
+02:21.80,141.8,chute,tronc 45°
+02:23.48,143.48,entree,total entrées 5
+02:39.76,159.76,entree,total entrées 6
+02:40.00,160.0,course,vitesse max 3.5 m/s
+02:43.04,163.04,chute,tronc 46°
+02:48.72,168.72,sortie,total sorties 4
+02:49.60,169.6,entree,total entrées 7
+02:51.24,171.24,intrusion_debut,zone_interdite
+02:54.88,174.88,intrusion_fin,durée 3.7 s
+02:56.52,176.52,course,vitesse max 3.3 m/s
+02:56.80,176.8,chute,tronc 47°
+02:58.32,178.32,course,vitesse max 3.3 m/s

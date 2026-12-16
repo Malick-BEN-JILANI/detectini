@@ -1,0 +1,16 @@
+{
+  "run_id": "20261205_103419_mlp_base",
+  "date": "2026-12-05 10:34",
+  "hidden": "256-128",
+  "dropout": 0.3,
+  "lr": 0.001,
+  "batch": 64,
+  "params": 541316,
+  "epochs": 16,
+  "best_epoch": 6,
+  "train_time_s": 13.4,
+  "val_loss": 0.055,
+  "test_loss": 0.0157,
+  "test_acc": 0.9976,
+  "test_f1_macro": 0.996
+}

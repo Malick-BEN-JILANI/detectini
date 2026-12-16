@@ -1,0 +1,16 @@
+{
+  "run_id": "20261208_172030_mlp_chutes_terrasse",
+  "date": "2026-12-08 17:20",
+  "hidden": "256-128",
+  "dropout": 0.3,
+  "lr": 0.001,
+  "batch": 64,
+  "params": 541316,
+  "epochs": 11,
+  "best_epoch": 1,
+  "train_time_s": 15.9,
+  "val_loss": 0.3371,
+  "test_loss": 0.272,
+  "test_acc": 0.9257,
+  "test_f1_macro": 0.9211
+}

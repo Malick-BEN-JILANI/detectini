@@ -1,0 +1,15 @@
+video,debut_s,fin_s,classe,ensemble
+IMG_9787.mov,0.0,33.88,immobile,train
+IMG_9787.mov,33.88,37.76,incertain,train
+IMG_9787.mov,37.76,44.88,immobile,train
+IMG_9787.mov,44.88,47.88,incertain,train
+IMG_9787.mov,47.88,52.28,immobile,train
+IMG_9787.mov,52.28,53.24,incertain,train
+IMG_9787.mov,53.24,66.92,immobile,train
+IMG_9787.mov,66.92,77.24,immobile,val
+IMG_9787.mov,77.24,81.26,incertain,val
+IMG_9787.mov,81.26,83.84,incertain,test
+IMG_9787.mov,83.84,87.8,immobile,test
+IMG_9787.mov,87.8,90.08,incertain,test
+IMG_9787.mov,90.08,95.0,immobile,test
+IMG_9787.mov,95.0,95.6,incertain,test

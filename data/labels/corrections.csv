@@ -1,0 +1,5 @@
+video,debut_s,fin_s,classe,raison
+IMG_9788.mov,20.5,23.0,incertain,personne deja au sol qui bouge les jambes (pas une chute)
+IMG_9832.mov,0.4,2.0,chute,chute en arriere en s'asseyant : tronc reste droit (angle < 45) mais hanches descendent de 6.5 a 9.0
+IMG_9834.mov,0.0,1.6,chute,video commence pendant la chute (tronc de 28 a 88 degres)
+IMG_9836.mov,1.4,3.0,chute,personne loin : chute visible de 1.4 a 3.0 s (detection perdue ensuite)

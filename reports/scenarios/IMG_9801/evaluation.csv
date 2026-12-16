@@ -1,0 +1,20 @@
+critere,attendu,obtenu,score
+intrusion 19–34s,détecté,oui (19.0s),1.0
+stationnement 38–76s,détecté,oui (61.4s),1.0
+course 77–96s,détecté,oui (92.3s),1.0
+chute 104–113s,détecté,oui (104.7s),1.0
+entree 121–121s,détecté,NON,0.0
+sortie 124–124s,détecté,NON,0.0
+faux positifs (événements sans vérité terrain),0,"10 (3.5 / min) : sortie@121s, sortie@127s, entree@128s, sortie@132s, entree@133s, sortie@137s, entree@138s, sortie@142s, entree@142s, course@155s",
+intrusion 19–34s : durée couverte,≥ 90 %,81%,0.8058510638297872
+vitesse_marche (3 m en 3.00 s),1.00 m/s,"0.93 m/s (erreur 0.07 m/s, 7%)",
+vitesse_course (3 m en 2.00 s),1.50 m/s,"1.51 m/s (erreur 0.01 m/s, 0%)",
+état « immobile » 38–76s — REGLES,100 %,94% des images,0.9369085173501577
+état « immobile » 38–76s — MLP,100 %,100% des images,1.0
+état « course » 77–96s — REGLES,100 %,12% des images,0.12184873949579832
+état « course » 77–96s — MLP,100 %,68% des images,0.6848739495798319
+état « chute » 104–113s — REGLES,100 %,15% des images,0.14601769911504425
+état « chute » 104–113s — MLP,100 %,78% des images,0.7787610619469026
+course 77–96s détecté — MLP,détecté,oui,1.0
+chute 104–113s détecté — MLP,détecté,oui,1.0
+fausses alertes de chute — MLP,0,"10 (3.5 / min) : 12s, 19s, 79s, 81s, 84s, 89s, 91s, 94s, 97s, 122s",

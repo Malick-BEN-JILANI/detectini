@@ -1,0 +1,17 @@
+# Calcul et données
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+
+# Vision / pose
+mediapipe
+opencv-python
+
+# Réseau de neurones (MLP) — version CPU : pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+
+# Interface web (app.py)
+streamlit
+streamlit-image-coordinates
